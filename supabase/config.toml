@@ -1,0 +1,3 @@
+[functions.download-apk]
+verify_jwt = false
+entrypoint = "./functions/download-apk/index.ts"
